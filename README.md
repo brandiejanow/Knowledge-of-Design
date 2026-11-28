@@ -2,7 +2,7 @@
 
 A public record of the people, programs, research, and conversations developing KoD. The website presents a concise directory; individual pages and structured data files preserve the material behind it.
 
-**[Explore KoD](https://brandiejanow.github.io/Knowledge-of-Design/)**
+**[Explore KoD](https://knowledgeofdesign.com/)**
 
 ## Main collections
 
@@ -18,11 +18,11 @@ The homepage introduces KoD through selected examples of publications, KoD Conne
 
 ## Research publications
 
-- [Design Ecosystems](https://brandiejanow.github.io/Knowledge-of-Design/research.html#design-ecosystems) presents a six area model on the Research page, examining culture, materials, labor, institutions, decisions, and ecological effects.
-- [Design Education and Its Future](https://brandiejanow.github.io/Knowledge-of-Design/research.html#design-education) examines AI in design education alongside curriculum, ethics, research, STEAM and industry preparation. The concise study and its curriculum chart are published within the Research page.
-- [Making a Design Culture](https://brandiejanow.github.io/Knowledge-of-Design/making-a-design-culture.html) is a full, readable research publication.
-- [KoD Connect: The Project Before the Project](https://brandiejanow.github.io/Knowledge-of-Design/connect.html#session-01) is the first online session record.
-- [Lessons Learned](https://brandiejanow.github.io/Knowledge-of-Design/lessons-learned.html) records feedback from the 2025 event review and the 2026 speaker discussion, distinguishing suggestions from verified decisions.
+- [Design Ecosystems](https://knowledgeofdesign.com/research.html#design-ecosystems) presents a six area model on the Research page, examining culture, materials, labor, institutions, decisions, and ecological effects.
+- [Design Education and Its Future](https://knowledgeofdesign.com/research.html#design-education) examines AI in design education alongside curriculum, ethics, research, STEAM and industry preparation. The concise study and its curriculum chart are published within the Research page.
+- [Making a Design Culture](https://knowledgeofdesign.com/making-a-design-culture.html) is a full, readable research publication.
+- [KoD Connect: The Project Before the Project](https://knowledgeofdesign.com/connect.html#session-01) is the first online session record.
+- [Lessons Learned](https://knowledgeofdesign.com/lessons-learned.html) records feedback from the 2025 event review and the 2026 speaker discussion, distinguishing suggestions from verified decisions.
 
 ## Structured data
 
@@ -36,7 +36,7 @@ The public record distinguishes a session record from its interpretation. Prelim
 
 Use no em dashes in website copy, metadata, documentation, or publications. Use commas, full stops, colons, or parentheses instead.
 
-[Sources and provenance](https://brandiejanow.github.io/Knowledge-of-Design/provenance.html)
+[Sources and provenance](https://knowledgeofdesign.com/provenance.html)
 
 ## Publication review standard
 
